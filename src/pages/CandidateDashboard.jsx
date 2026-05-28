@@ -278,7 +278,7 @@ const CandidateDashboard = () => {
         {/* Left column - Calendar & Filters */}
         <div className="col-12 col-lg-4 d-flex flex-column gap-3">
           <h3 className="h5 mb-0">Visual Calendar</h3>
-          <p className="small text-muted mb-0">Highlighting dates with active open interview slots</p>
+          <p className="small  mb-0">Highlighting dates with active open interview slots</p>
           <CalendarView 
             slots={availableSlots} 
             onSelectDate={handleSelectDate} 
